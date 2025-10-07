@@ -1,0 +1,8 @@
+Example Color Palette:
+Primary (Neutral): Light Beige (#f4f1e1) or Cream (#f1f0f0)
+Secondary (Accent): Deep Green (#4a7c56) or Olive Green (#6a7f57)
+Accent (Contrast): Burgundy (#9b2d20) or Rust (#b44d29)
+How to Use the Colors:
+Backgrounds and Walls: Use the neutral color (light beige or cream) for walls, major backgrounds, or main areas to keep the space light and inviting.
+Signage and Highlights: Use the deep green or olive for accent elements like book shelves, section headers, or accent walls to create a natural and earthy feel.
+Buttons, Call-to-Action Areas, or Small Features: Use the rich burgundy or rust for smaller features like buttons, checkout areas, or decorative items to add visual interest.

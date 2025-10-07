@@ -1,0 +1,61 @@
+.footer {
+    display: flex;
+    justify-content: space-between; /* Space out left, center, and right sections */
+    align-items: center;
+    background-color: #333; /* Footer background color */
+    color: #fff; /* Footer text color */
+    padding: 15px 20px; /* Spacing for the footer */
+    border-top: 1px solid #444; /* Add a top border */
+    height: auto;
+  }
+  
+  .footer-left,
+  .footer-center,
+  .footer-right {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center-align items in each section */
+    text-align: center;
+  }
+  
+  .footer-left p,
+  .footer-right p {
+    margin: 5px 0; /* Add spacing between text */
+    font-size: 14px;
+  }
+  
+  .footer-center {
+    flex: 1; /* Take up available space for the center */
+  }
+  
+  .footer-links {
+    list-style: none; /* Remove default list styles */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px; /* Add spacing between links */
+  }
+  
+  .footer-links li {
+    font-size: 14px;
+  }
+  
+  .footer-links a {
+    color: #fff; /* Link text color */
+    text-decoration: none; /* Remove underline */
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline; /* Add underline on hover */
+  }
+  
+  .social-link {
+    margin: 0 10px;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  .social-link:hover {
+    text-decoration: underline;
+  }
+  

@@ -1,0 +1,28 @@
+[
+    {
+      "branch": "Computer Science",
+      "bookCount": 7,
+      "categoryId": 1
+    },
+    {
+      "branch": "Mechanical Engineering",
+      "bookCount": 8,
+      "categoryId": 2
+    },
+    {
+      "branch": "Electrical Engineering",
+      "bookCount": 8,
+      "categoryId": 3
+    },
+    {
+      "branch": "Civil Engineering",
+      "bookCount": 8,
+      "categoryId": 4
+    },
+    {
+      "branch": "Electronics and Com..",
+      "bookCount": 8,
+      "categoryId": 5
+    }
+  ]
+  

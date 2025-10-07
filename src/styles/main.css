@@ -1,0 +1,21 @@
+.main{
+    margin: 2% 1% 2% 1% ;
+    display: flex;
+    gap: 2%;
+}
+
+.left{
+    width: 25%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.middle{
+    width: 60%;
+}
+.right{
+    width: 18%;
+}
+

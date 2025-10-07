@@ -1,0 +1,42 @@
+.CardCat{
+    display: flex;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 2%;
+}
+
+.number-of-books{
+    padding-left: 20%;
+    
+}
+
+
+.CardCat {
+    padding: 20px 10px 20px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease, font-size 0.3s ease;
+  }
+  
+  .category-name {
+    transition: font-size 0.3s ease;
+  }
+  
+  .number-of-books {
+    font-size: 16px;
+    color: #555;
+    transition: font-size 0.3s ease;
+  }
+  
+  .CardCat:hover {
+    transform: scale(1.005); /* Scale the component */
+    background-color:  #73b0f1;
+    color: white;
+  }
+  
+  .CardCat:hover .category-name,
+  .CardCat:hover .number-of-books {
+    font-size: 1.05rem; /* Increase font size on hover */
+  }
+  

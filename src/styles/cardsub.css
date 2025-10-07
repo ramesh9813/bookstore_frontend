@@ -1,0 +1,33 @@
+.semester-category{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.semester{
+    background-color:white;
+    padding: 15px;
+}
+
+.semester-category {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 5px; 
+  }
+  
+  .semester {
+    padding: 10px 20px; 
+    font-size: 16px; 
+    border: 1px solid #ddd; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    text-align: center; 
+    transition: all 0.3s ease; 
+  }
+  
+  .semester:hover {
+    background-color: #73b0f1; 
+    color: #fff; 
+    font-size: 18px; 
+    transform: scale(1.05); 
+  }
+  

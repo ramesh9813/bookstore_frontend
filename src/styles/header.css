@@ -1,0 +1,49 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  background-color: #333; 
+  color: #fff; 
+  padding: 10px 20px; 
+  height: 60px;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.home-link,
+.login-link {
+  color: #fff; 
+  text-decoration: none; 
+  font-size: 16px;
+  margin: 0 10px;
+}
+
+.home-link:hover,
+.login-link:hover {
+  text-decoration: underline; 
+}
+
+.header-center {
+  flex: 1; 
+  display: flex;
+  justify-content: center; 
+}
+
+.search-bar {
+  width: 60%; 
+  max-width: 400px; 
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-bar:focus {
+  outline: none; 
+  border-color: #007BFF; 
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+}

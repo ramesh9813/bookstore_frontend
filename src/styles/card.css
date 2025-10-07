@@ -1,0 +1,70 @@
+.card{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+}
+.card .image{
+    height: 22vh;
+    padding-top: 1%;
+}
+
+.card {
+    
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.2s ease, font-size 0.2s ease;
+  }
+  
+  .image {
+    height: 150px;
+    background-color: #f4f4f4;
+    margin-bottom: 15px;
+  }
+  
+  .auth-download {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-gap: 7px; 
+    padding: 10px;
+  }
+
+
+  /* making the grid like structure */
+  .auth-download .buttom{
+    background-color: #73b0f1;
+    padding: 5%;
+  }
+
+  .rating, .title, .author, .download {
+    font-size: 12px;
+    color: #555;
+    transition: font-size 0.3s ease;
+    margin-bottom: 10px;
+  }
+
+
+  .title{
+    font-size: 16px;
+  }
+  
+  .card:hover {
+    cursor: pointer;
+    background-color: #73b0f1;
+  }
+  
+  .card:hover .rating,
+  .card:hover .title,
+  .card:hover .author,
+  .card:hover .download {
+    font-size: 1.00rem;
+    color: white; 
+    
+  }
+  
+  .card:hover .buttom{
+    background-color: #333333;
+    color: white;
+    border-radius: 5px;
+  }
